@@ -44,3 +44,8 @@ ALU-verilog/
 │
 └── simulation/
     └── waveform.png
+
+    ## Verification
+Self-checking testbench covering all 2048 input combinations: passed.
+Results are unsigned; subtraction wraps around when B > A.
+Divide by zero returns quotient 0 and remainder A.
